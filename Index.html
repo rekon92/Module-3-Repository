@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sam Phillips Web Development Portfolio</title>
+    <meta name="description"
+      content="Portfolio showcasing Sam Phillips' front-end web development projects, accessibility focus, and responsive design skills.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <header>
+      <h1 class="brand">Sam Phillips</h1>
+      <nav>
+        <button class="menu-toggle hamburger" aria-label="Toggle navigation">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <div class="nav-links nav-menu">
+          <a href="#about" class="active">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+      <p>Front-end developer focused on accessibility, responsive design, and clean code.</p>
+    </header>
+
+    <main>
+      <section id="about" class="about-me">
+        <h2>About Me</h2>
+        <p>I’m a web developer learning modern technologies and building projects to improve my skills. I enjoy creating
+          accessible, responsive interfaces and solving problems with clean, semantic HTML and CSS.</p>
+        <ul class="skills-list">
+          <li>HTML5 and semantic markup</li>
+          <li>Responsive layout with CSS Grid and Flexbox</li>
+          <li>Accessible web design and keyboard support</li>
+          <li>JavaScript for dynamic, interactive UI</li>
+          <li>Version control with Git</li>
+        </ul>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div style="text-align:center;">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+        </div>
+
+        <div class="project-card project" data-category="web">
+          <img src="project1.svg" alt="Screenshot of portfolio website">
+          <h3>Responsive Portfolio Site</h3>
+          <p>A clean, modern portfolio built with semantic HTML and CSS Grid, optimized for mobile and desktop
+            viewports.</p>
+        </div>
+
+        <div class="project-card project" data-category="web">
+          <img src="project2.svg" alt="Screenshot of a task tracker app">
+          <h3>Interactive Task Tracker</h3>
+          <p>An accessible task management app using JavaScript for dynamic updates, keyboard support, and local
+            storage.</p>
+        </div>
+
+        <div class="project-card project" data-category="mobile">
+          <img src="project3.svg" alt="Screenshot of a travel blog layout">
+          <h3>Travel Blog Layout</h3>
+          <p>A responsive travel blog layout demonstrating CSS Flexbox, image optimization, and scalable typography.</p>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>If you’d like to get in touch, please send a message using the form below.</p>
+        <form id="contact-form" class="contact-form" action="#" method="post" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Write your message here" required></textarea>
+          </div>
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Sam Phillips. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+
+</html>
